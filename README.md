@@ -1,10 +1,10 @@
-# Urban Mend
+# Urban Drone Patch Plan
 
 **Chenfu Huang** · Individual concept in product and service design
 
-[Read the case study](https://chenfu-huang.github.io/urban-mend/) · [中文案例](https://chenfu-huang.github.io/urban-mend/?lang=zh) · [Drone station](https://chenfu-huang.github.io/urban-mend/#station) · [Watch the 24-second story](https://chenfu-huang.github.io/urban-mend/#story) · [Try Bloom Studio](https://chenfu-huang.github.io/urban-mend/#studio)
+[Read the case study](https://chenfu-huang.github.io/Urban-Drone-Patch-Plan/) · [中文案例](https://chenfu-huang.github.io/Urban-Drone-Patch-Plan/?lang=zh) · [Drone station](https://chenfu-huang.github.io/Urban-Drone-Patch-Plan/#station) · [Watch the 24-second story](https://chenfu-huang.github.io/Urban-Drone-Patch-Plan/#story) · [Try Bloom Studio](https://chenfu-huang.github.io/Urban-Drone-Patch-Plan/#studio)
 
-[![Urban Mend drone above a brick wall](preview.png)](https://chenfu-huang.github.io/urban-mend/)
+[![Urban Mend drone above a brick wall](preview.png)](https://chenfu-huang.github.io/Urban-Drone-Patch-Plan/)
 
 What if a visitor could draw a flower on a phone and see it take shape in clay on a wall? Urban Mend explores that question through a drone concept, a community design service and a hands-on simulation.
 
